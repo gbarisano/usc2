@@ -1,0 +1,217 @@
+{
+  "Images": [
+    {
+      "Name": "i0",
+      "Description": "",
+      "Path": "images/usc2-20260609-102117",
+      "Width": 18886,
+      "Height": 8411,
+      "MaxLevel": 0
+    }
+  ],
+  "Header": "",
+  "Rotation": 0,
+  "Layout": {
+    "Grid": [
+      [
+        "i0"
+      ]
+    ]
+  },
+  "Stories": [
+    {
+      "Name": "",
+      "Description": "",
+      "Waypoints": []
+    }
+  ],
+  "Channels": [
+    {
+      "Rendered": false,
+      "Name": "PanCK",
+      "Path": "PanCK_0__PanCK"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD68",
+      "Path": "CD68_1__CD68"
+    },
+    {
+      "Rendered": false,
+      "Name": "Membrane",
+      "Path": "Membrane_2__Membrane"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD45",
+      "Path": "CD45_3__CD45"
+    },
+    {
+      "Rendered": false,
+      "Name": "DAPI",
+      "Path": "DAPI_4__DAPI"
+    },
+    {
+      "Rendered": true,
+      "Name": "Hematoxylin",
+      "Path": "HE-0_0__HE"
+    },
+    {
+      "Rendered": true,
+      "Name": "Eosin",
+      "Path": "HE-0_0__HE"
+    }
+  ],
+  "Masks": [
+    {
+      "Path": "Tumor",
+      "Name": "Tumor",
+      "Colors": [
+        "308e36"
+      ],
+      "Channels": [
+        "Tumor"
+      ]
+    },
+    {
+      "Path": "FibroblastsCAFs",
+      "Name": "Fibroblasts/CAFs",
+      "Colors": [
+        "610a30"
+      ],
+      "Channels": [
+        "Fibroblasts/CAFs"
+      ]
+    },
+    {
+      "Path": "T-Cells",
+      "Name": "T Cells",
+      "Colors": [
+        "ffa001"
+      ],
+      "Channels": [
+        "T Cells"
+      ]
+    },
+    {
+      "Path": "Macrophages",
+      "Name": "Macrophages",
+      "Colors": [
+        "05d7f9"
+      ],
+      "Channels": [
+        "Macrophages"
+      ]
+    },
+    {
+      "Path": "Endothelial-Cells",
+      "Name": "Endothelial Cells",
+      "Colors": [
+        "f90a01"
+      ],
+      "Channels": [
+        "Endothelial Cells"
+      ]
+    },
+    {
+      "Path": "MyometriumMyofibroblasts",
+      "Name": "Myometrium/Myofibroblasts",
+      "Colors": [
+        "f100fe"
+      ],
+      "Channels": [
+        "Myometrium/Myofibroblasts"
+      ]
+    },
+    {
+      "Path": "MonocytesMDSC",
+      "Name": "Monocytes/MDSC",
+      "Colors": [
+        "fbfb00"
+      ],
+      "Channels": [
+        "Monocytes/MDSC"
+      ]
+    },
+    {
+      "Path": "ActivatedStressed-Stroma",
+      "Name": "Activated/Stressed Stroma",
+      "Colors": [
+        "ff9f00"
+      ],
+      "Channels": [
+        "Activated/Stressed Stroma"
+      ]
+    },
+    {
+      "Path": "Plasma-Cells",
+      "Name": "Plasma Cells",
+      "Colors": [
+        "0c00ff"
+      ],
+      "Channels": [
+        "Plasma Cells"
+      ]
+    },
+    {
+      "Path": "Cell-Border",
+      "Name": "Cell Border",
+      "Colors": [
+        "fcfafa"
+      ],
+      "Channels": [
+        "Cell Border"
+      ]
+    }
+  ],
+  "Groups": [
+    {
+      "Name": "Overview",
+      "Colors": [
+        "00ff00",
+        "ffff00",
+        "00ffff",
+        "ff00ff",
+        "ffffff"
+      ],
+      "Channels": [
+        "PanCK",
+        "CD68",
+        "Membrane",
+        "CD45",
+        "DAPI"
+      ],
+      "Descriptions": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "Name": "H&E",
+      "Path": "HE-0_0__HE",
+      "Colors": [
+        "6000A0",
+        "D030D0"
+      ],
+      "Channels": [
+        "Hematoxylin",
+        "Eosin"
+      ]
+    }
+  ],
+  "PixelsPerMicron": 8.313868834336144,
+  "FirstViewport": {
+    "Zoom": 0.445356348618024,
+    "Pan": [
+      1.122696468909761,
+      0.49999999999999994
+    ]
+  },
+  "Lensing": {
+    "Group": "H&E",
+    "Rad": 100
+  }
+}
